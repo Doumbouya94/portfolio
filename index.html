@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aboubacar · portfolio</title>
+  <meta name="description" content="Portfolio — projets, compétences, contact" />
+
+  <!-- Devicons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          fontFamily: { sans: ["Inter", "system-ui", "sans-serif"] },
+          boxShadow: { soft: "0 24px 80px -28px rgb(0 0 0 / 0.25)" }
+        }
+      }
+    }
+  </script>
+
+  <!-- Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Styles custom -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="bg-white text-neutral-900 dark:bg-neutral-950 dark:text-neutral-100 font-sans">
+  <!-- Header -->
+  <header class="sticky top-0 z-50 backdrop-blur
+                 supports-[backdrop-filter]:bg-white/70 dark:supports-[backdrop-filter]:bg-neutral-950/70
+                 border-b border-neutral-200 dark:border-white/10">
+    <nav class="container mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="#" class="font-semibold tracking-tight">Aboubacar.dev</a>
+      <div class="flex items-center gap-4 text-sm">
+        <a href="#projets" class="hover:opacity-80">Projets</a>
+        <a href="#a-propos" class="hover:opacity-80">À propos</a>
+        <a href="#contact" class="hover:opacity-80">Contact</a>
+        <button id="themeToggle" aria-label="Basculer le thème"
+                class="rounded-lg px-2 py-1 border border-neutral-300 dark:border-white/10">☀︎/☾</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container mx-auto px-4">
+    <!-- HERO -->
+    <section class="relative overflow-visible mt-10 sm:mt-16 rounded-2xl
+                    bg-gradient-to-b from-neutral-50 to-white dark:from-white/5 dark:to-transparent
+                    p-8 sm:p-12 shadow-soft">
+      <div class="grid lg:grid-cols-2 gap-10 items-center">
+        <!-- Texte -->
+        <div class="space-y-6 fade-up" style="animation-delay:.05s">
+          <div class="inline-flex items-center rounded-full border px-20 py-2 text-l
+                      bg-neutral-100 border-neutral-200 text-neutral-700
+                      dark:bg-white/5 dark:border-white/10 dark:text-neutral-200">
+            Étudiant en Technique de l'informatique
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight text-neutral-900 dark:text-white">
+            Développeur <span class="text-indigo-600 dark:text-indigo-300">web.</span><br>
+            Je conçois des interfaces claires et efficaces.
+          </h1>
+
+          <ul class="flex items-center gap-4 text-2xl sm:text-3xl leading-none" aria-label="Stack">
+            <li aria-label="HTML5" title="HTML5">
+              <i tabindex="0"
+                 class="devicon-html5-plain colored inline-block transition-transform duration-300 ease-out
+                 hover:-translate-y-1 hover:scale-110 focus-visible:-translate-y-1 focus-visible:scale-110"></i>
+            </li>
+            <li aria-label="CSS3" title="CSS3">
+              <i tabindex="0"
+                 class="devicon-css3-plain colored inline-block transition-transform duration-300 ease-out
+                 hover:-translate-y-1 hover:scale-110 focus-visible:-translate-y-1 focus-visible:scale-110"></i>
+            </li>
+            <li aria-label="JavaScript" title="JavaScript">
+              <i tabindex="0"
+                 class="devicon-javascript-plain colored inline-block transition-transform duration-300 ease-out
+                 hover:-translate-y-1 hover:scale-110 focus-visible:-translate-y-1 focus-visible:scale-110"></i>
+            </li>
+            <li aria-label="PHP" title="PHP">
+              <i tabindex="0"
+                 class="devicon-php-plain colored inline-block transition-transform duration-300 ease-out
+                 hover:-translate-y-1 hover:scale-110 focus-visible:-translate-y-1 focus-visible:scale-110"></i>
+            </li>
+            <li aria-label="C#" title="C#">
+              <i tabindex="0"
+                 class="devicon-csharp-plain colored inline-block transition-transform duration-300 ease-out
+                 hover:-translate-y-1 hover:scale-110 focus-visible:-translate-y-1 focus-visible:scale-110"></i>
+            </li>
+          </ul>
+
+         <div class="flex flex-wrap gap-3">
+  <a href="#projets"
+     class="inline-flex items-center gap-2 bg-neutral-900 text-white dark:bg-white dark:text-neutral-900
+            px-4 py-2 rounded-xl font-medium hover:opacity-90 transition">
+    Voir mes projets →
+  </a>
+
+  <a href="https://github.com/" target="_blank" rel="noopener"
+     class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border
+            border-neutral-300 text-neutral-900 hover:bg-neutral-50
+            dark:border-white/10 dark:text-neutral-200 dark:hover:bg-white/5">
+    GitHub
+  </a>
+
+  <a href="https://www.linkedin.com/in/aboubacar-sidiki-doumbouya-a09b1b2a0/" target="_blank" rel="noopener"
+     class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border
+            border-neutral-300 text-neutral-900 hover:bg-neutral-50
+            dark:border-white/10 dark:text-neutral-200 dark:hover:bg-white/5">
+    LinkedIn
+  </a>
+
+  <a href="assets/Aboubacar_Sidiki__CV.pdf" target="_blank" rel="noopener"
+     class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border
+            border-neutral-300 text-neutral-900 hover:bg-neutral-50
+            dark:border-white/10 dark:text-neutral-200 dark:hover:bg-white/5">
+    CV
+  </a>
+</div>
+
+        </div>
+
+        <!-- Portrait -->
+        <div class="justify-self-center fade-up group" style="animation-delay:.5s">
+          <div id="doum"
+               class="relative h-96 w-64 sm:h-[28rem] sm:w-80 overflow-hidden rounded-2xl
+                      transition-transform duration-300 hover:scale-[1.02]
+                      shadow-[0_25px_80px_-30px_rgba(0,0,0,.25)]">
+            <img src="doum.png" alt="doum"
+                 class="h-full w-full object-cover object-[60%_center]" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJETS -->
+    <section id="projets" class="py-14">
+      <div class="mb-6">
+        <h2 class="text-2xl sm:text-3xl font-semibold text-neutral-900 dark:text-white">Projets</h2>
+        <p class="text-neutral-900 dark:text-neutral-400">
+          Trois projets pour montrer ma façon de coder et de penser.
+        </p>
+      </div>
+
+      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <!-- Carte 1 -->
+        <article class="rounded-2xl overflow-hidden border border-neutral-200 bg-white
+                        dark:border-white/10 dark:bg-white/5">
+          <div class="h-44 w-full bg-neutral-900/5 dark:bg-white/5">
+            <video
+              class="h-full w-full object-cover"
+              src="videos/trouv.ta.voi.mp4"
+              autoplay muted loop playsinline preload="Démo : TrouveTaVoiture">
+            </video>
+          </div>
+
+          <div class="p-5 space-y-3">
+            <div class="flex items-center justify-between">
+              <h3 class="font-semibold text-neutral-900 dark:text-white">TrouveTaVoiture</h3>
+              <div class="flex gap-2 text-xs">
+                <span class="px-2 py-1 rounded border border-neutral-300 bg-neutral-100 text-neutral-800
+                              dark:bg-white/10 dark:border-white/10 dark:text-neutral-200">HTML</span>
+                <span class="px-2 py-1 rounded border border-neutral-300 bg-neutral-100 text-neutral-800
+                              dark:bg-white/10 dark:border-white/10 dark:text-neutral-200">CSS</span>
+                <span class="px-2 py-1 rounded border border-neutral-300 bg-neutral-100 text-neutral-800
+                              dark:bg-white/10 dark:border-white/10 dark:text-neutral-200">JS</span>
+              </div>
+            </div>
+            <p class="text-sm text-neutral-900 dark:text-neutral-300">
+              Recherchez votre voiture et passez à la vitesse supérieure.
+            </p>
+            <div class="flex gap-4 text-sm">
+              <a href="#" class="underline text-neutral-900 dark:text-neutral-200">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Carte 2 -->
+        <article class="rounded-2xl overflow-hidden border border-neutral-200 bg-white
+                        dark:border-white/10 dark:bg-white/5">
+          <div class="h-44 w-full">
+            <video
+              class="h-full w-full object-cover"
+              src="videos/rest.gui.mp4"
+              autoplay muted loop playsinline preload="Démo : prise de commande">
+            </video>
+          </div>
+
+          <div class="p-5 space-y-3">
+            <div class="flex items-center justify-between">
+              <h3 class="font-semibold text-neutral-900 dark:text-white">Nimba Restaurant</h3>
+              <div class="flex gap-2 text-xs">
+                <span class="px-2 py-1 rounded border border-neutral-300 bg-neutral-100 text-neutral-800
+                              dark:bg-white/10 dark:border-white/10 dark:text-neutral-200">HTML</span>
+                <span class="px-2 py-1 rounded border border-neutral-300 bg-neutral-100 text-neutral-800
+                              dark:bg-white/10 dark:border-white/10 dark:text-neutral-200">CSS</span>
+                <span class="px-2 py-1 rounded border border-neutral-300 bg-neutral-100 text-neutral-800
+                              dark:bg-white/10 dark:border-white/10 dark:text-neutral-200">C#</span>
+                <span class="px-2 py-1 rounded border border-neutral-300 bg-neutral-100 text-neutral-800
+                              dark:bg-white/10 dark:border-white/10 dark:text-neutral-200">ASP.NET</span>
+              </div>
+            </div>
+            <p class="text-sm text-neutral-900 dark:text-neutral-300">
+              Gestion des commandes de Nimba Restaurant : prise de commande simple et rapide.
+            </p>
+            <div class="flex gap-4 text-sm">
+              <a href="#" class="underline text-neutral-900 dark:text-neutral-200">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Carte 3 -->
+        <article class="rounded-2xl overflow-hidden border border-neutral-200 bg-white
+                        dark:border-white/10 dark:bg-white/5">
+          <div class="h-44 w-full bg-neutral-900/5 dark:bg-white/5">
+            <video
+              class="h-full w-full object-cover"
+              src="videos/ges.tach.mp4"
+              autoplay muted loop playsinline preload="Démo : Gestionnaire de tâches">
+            </video>
+          </div>
+
+          <div class="p-5 space-y-3">
+            <div class="flex items-center justify-between">
+              <h3 class="font-semibold text-neutral-900 dark:text-white">Gestionnaire de tâches</h3>
+              <div class="flex gap-2 text-xs">
+                <span class="px-2 py-1 rounded border border-neutral-300 bg-neutral-100 text-neutral-800
+                              dark:bg-white/10 dark:border-white/10 dark:text-neutral-200">HTML</span>
+                <span class="px-2 py-1 rounded border border-neutral-300 bg-neutral-100 text-neutral-800
+                              dark:bg-white/10 dark:border-white/10 dark:text-neutral-200">CSS</span>
+                <span class="px-2 py-1 rounded border border-neutral-300 bg-neutral-100 text-neutral-800
+                              dark:bg-white/10 dark:border-white/10 dark:text-neutral-200">JS</span>
+              </div>
+            </div>
+            <p class="text-sm text-neutral-900 dark:text-neutral-300">
+              Gérez vos tâches avec soin et efficacité. Données conservées localement.
+            </p>
+            <div class="flex gap-4 text-sm">
+              <a href="#" class="underline text-neutral-900 dark:text-neutral-200">Code</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- A PROPOS -->
+    <section id="a-propos" class="py-12">
+      <h2 class="text-2xl sm:text-3xl font-semibold text-neutral-900 dark:text-white mb-3">À propos</h2>
+      <p class="text-neutral-900 dark:text-neutral-300 max-w-prose">
+        Étudiant finissant en Technique de l’informatiques (Collège LaSalle), avec des bases solides en développement (HTML,
+CSS, Python, C#, SQL). Motivé à mettre en pratique mes compétences techniques dans un stage en développement
+web. Reconnu pour ma gestion du temps, mon esprit logique et ma capacité d’apprentissage rapide.
+      </p>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-12">
+      <h2 class="text-2xl sm:text-3xl font-semibold text-neutral-900 dark:text-white mb-3">Contact</h2>
+      <p class="text-neutral-900 dark:text-neutral-300">
+        Le plus simple :
+        <a class="underline" href="mailto:sidiki940917@gmail.com">sidiki940917@gmail.com</a>
+      </p>
+
+      <!-- Formulaire mailto (basique, pas de backend) -->
+      <form class="mt-6 grid gap-3 max-w-md" onsubmit="return handleMailto(event)">
+        <input id="name"
+               class="px-3 py-2 rounded-xl bg-white border border-neutral-300
+                      text-neutral-900 placeholder-neutral-700
+                      dark:bg-white/5 dark:border-white/10 dark:text-neutral-100 dark:placeholder-neutral-400"
+               placeholder="Votre nom" required>
+        <input id="email" type="email"
+               class="px-3 py-2 rounded-xl bg-white border border-neutral-300
+                      text-neutral-900 placeholder-neutral-700
+                      dark:bg-white/5 dark:border-white/10 dark:text-neutral-100 dark:placeholder-neutral-400"
+               placeholder="Votre email" required>
+        <textarea id="message" rows="4"
+               class="px-3 py-2 rounded-xl bg-white border border-neutral-300
+                      text-neutral-900 placeholder-neutral-700
+                      dark:bg-white/5 dark:border-white/10 dark:text-neutral-100 dark:placeholder-neutral-400"
+               placeholder="Votre message" required></textarea>
+        <button class="bg-neutral-900 text-white dark:bg-white dark:text-neutral-900
+                       px-4 py-2 rounded-xl font-medium hover:opacity-90 transition" type="submit">
+          Envoyer
+        </button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="container mx-auto px-4 py-8 text-sm text-neutral-600 dark:text-neutral-400">
+    © <span id="y"></span> Aboubacar
+  </footer>
+
+  <!-- Script custom -->
+  <script src="script.js" defer></script>
+</body>
+</html>
